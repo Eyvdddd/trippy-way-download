@@ -42,6 +42,6 @@ In a chase, aim for the cyan hexagon. The red triangles take your speed and nitr
 
 ## Running slowly?
 
-Open **Settings** and set Graphics to Medium or Low. It runs at 120 fps on High on an RTX 3050 laptop.
+Graphics is on **Auto**: the game picks a quality for your device and lowers it by itself when it runs slowly. You can also choose Low, Medium or High in **Settings**.
 
 Textures and street props: [Poly Haven](https://polyhaven.com) (CC0).
